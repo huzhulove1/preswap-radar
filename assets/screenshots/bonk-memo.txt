@@ -1,0 +1,2 @@
+Bonk (Bonk) on Solana — PreSwap Radar memo. Verdict: Relatively safer — still DYOR (score 88/100). Price ≈ $0.000001672; tracked DEX reserves ≈ $1.23M; 24h volume ≈ $1.33M. Data: Coingecko / GeckoTerminal market + pool stats, plus live Solana mint/freeze authority from RPC. Not financial advice.
+score=88

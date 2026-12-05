@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PreSwap Radar — Solana token check before you swap</title>
+  <meta name="description" content="Paste a Solana mint. Get plain-English liquidity, mint/freeze authority, and Coingecko market context before you buy." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <header class="top">
+    <div class="brand">
+      <img src="/logo.svg" alt="" width="36" height="36" />
+      <div>
+        <strong>PreSwap Radar</strong>
+        <span>Solana · before you swap</span>
+      </div>
+    </div>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Powered by Coingecko</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Consumer · Long Tail track</p>
+      <h1>Check a Solana token <em>before</em> you swap.</h1>
+      <p class="lede">
+        Paste a mint address. PreSwap Radar pulls live DEX liquidity from Coingecko’s GeckoTerminal,
+        cross-checks Coingecko market data, and reads mint / freeze authority straight from Solana RPC —
+        then explains the risks in plain English.
+      </p>
+
+      <form id="check-form" class="search">
+        <label class="sr" for="mint">Solana mint address</label>
+        <input id="mint" name="mint" autocomplete="off" spellcheck="false"
+          placeholder="Paste Solana mint (e.g. Bonk DezXAZ8z…)" required />
+        <button type="submit" id="go">Check token</button>
+      </form>
+      <div class="examples">
+        Try:
+        <button type="button" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">Bonk</button>
+        <button type="button" data-mint="So11111111111111111111111111111111111111112">Wrapped SOL</button>
+        <button type="button" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+      </div>
+    </section>
+
+    <section id="status" class="status hidden" aria-live="polite"></section>
+    <section id="result" class="result hidden"></section>
+
+    <section id="how" class="how">
+      <h2>How Coingecko + Solana are used</h2>
+      <div class="grid3">
+        <article>
+          <h3>1. GeckoTerminal pools</h3>
+          <p>Token price, FDV/mcap, total DEX reserves and top Solana pools — via Coingecko’s onchain Public API.</p>
+        </article>
+        <article>
+          <h3>2. Coingecko coin page</h3>
+          <p>When a coin id exists, we load categories, 24h change and market cap for a second opinion.</p>
+        </article>
+        <article>
+          <h3>3. Solana mint account</h3>
+          <p>Live <code>getAccountInfo</code> on the mint: is mint authority or freeze authority still active?</p>
+        </article>
+      </div>
+      <p class="fine">
+        Market data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">Coingecko</a>.
+        Not financial advice. Always DYOR.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>PreSwap Radar · built for Coingecko Long Tail (Consumer Apps) · Dec 2026</span>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
