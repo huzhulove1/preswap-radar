@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-05T12:34:55.367Z",
+  "network": "solana",
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "token": {
+    "name": "USD Coin",
+    "symbol": "USDC",
+    "decimals": 6,
+    "image_url": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+    "coingecko_coin_id": "usd-coin",
+    "websites": [
+      "https://www.circle.com/en/usdc"
+    ]
+  },
+  "solana_mint": {
+    "found": true,
+    "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+    "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+    "supply": "8070940889332532",
+    "decimals": 6,
+    "isInitialized": true,
+    "ownerProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+  },
+  "coingecko": {
+    "id": "usd-coin",
+    "symbol": "usdc",
+    "categories": [
+      "Stablecoins",
+      "USD Stablecoin",
+      "Solana Ecosystem",
+      "Avalanche Ecosystem",
+      "Polygon Ecosystem",
+      "Near Protocol Ecosystem",
+      "Arbitrum Ecosystem",
+      "Celo Ecosystem"
+    ],
+    "price_usd": 0.999534,
+    "price_change_24h": 0.04772,
+    "market_cap_usd": 68759197742,
+    "homepage": "https://www.circle.com/en/usdc",
+    "attribution": "Coin data by Coingecko"
+  },
+  "analysis": {
+    "score": 57,
+    "verdict": "Caution — check risks below",
+    "signals": [
+      {
+        "level": "warn",
+        "code": "mint_authority_live_issuer",
+        "title": "Mint authority is live (expected for some issuers)",
+        "detail": "This mint can still issue new tokens. For large Coingecko-listed assets (e.g. stables), that is often intentional. For unknown memes, treat it as a hard risk."
+      },
+      {
+        "level": "warn",
+        "code": "freeze_authority_live",
+        "title": "Freeze authority is still live",
+        "detail": "Accounts can be frozen by the authority. Higher custody / rug risk for traders."
+      },
+      {
+        "level": "ok",
+        "code": "liquidity_ok",
+        "title": "Meaningful DEX liquidity",
+        "detail": "Total tracked reserves ≈ $290.17M across GeckoTerminal pools."
+      },
+      {
+        "level": "ok",
+        "code": "listed_on_coingecko",
+        "title": "Listed on Coingecko",
+        "detail": "Coin id “usd-coin” — market data available for cross-check."
+      }
+    ],
+    "metrics": {
+      "price_usd": 1.0023611795,
+      "reserve_usd": 290171793.20151126,
+      "volume_h24_usd": 1166826463.77195,
+      "market_cap_or_fdv_usd": 68953671639.262,
+      "top_pools": [
+        {
+          "name": "ACR / USDC",
+          "address": "2WbffFpVEFoi45ddtPLwqPCaA5zXK9DQgRR4Sah1P1KB",
+          "reserve_usd": 2514258934.2637,
+          "volume_h24": 2602719.68246299,
+          "dex": null
+        },
+        {
+          "name": "MONERO / USDC",
+          "address": "G2h61aaxmS1QYGaR25BXDh8d9NHjfnE2Yh6WYTvZGXpP",
+          "reserve_usd": 8096390947.9098,
+          "volume_h24": 410532.34954875,
+          "dex": null
+        },
+        {
+          "name": "SOL / USDC",
+          "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "reserve_usd": 13305310.0781,
+          "volume_h24": 235217061.009738,
+          "dex": null
+        },
+        {
+          "name": "GRAM / USDC",
+          "address": "6fYS7zGwvUX8sPj2tjPkhkoMNESCuzMa3xMP6mZ3KsqL",
+          "reserve_usd": 9768684183.1896,
+          "volume_h24": 211802.197953812,
+          "dex": null
+        },
+        {
+          "name": "STELLAR / USDC",
+          "address": "5EGQWVQjBDKChsKwtyhZ2ZMhC8TxB2NApxGuk3DSxTWP",
+          "reserve_usd": 1112034918.7124,
+          "volume_h24": 1576936.88926262,
+          "dex": null
+        }
+      ]
+    }
+  },
+  "sources": {
+    "geckoterminal": "https://api.geckoterminal.com (Coingecko onchain / keyless Public API)",
+    "coingecko": "https://api.coingecko.com/api/v3",
+    "solana_rpc": "https://api.mainnet-beta.solana.com"
+  },
+  "memo": "USD Coin (USDC) on Solana — PreSwap Radar memo. Verdict: Caution — check risks below (score 57/100). Price ≈ $1.002; tracked DEX reserves ≈ $290.17M; 24h volume ≈ $1.17B. Watch-outs: Mint authority is live (expected for some issuers); Freeze authority is still live. Data: Coingecko / GeckoTerminal market + pool stats, plus live Solana mint/freeze authority from RPC. Not financial advice."
+}

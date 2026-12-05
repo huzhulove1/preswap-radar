@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-05T12:34:55.022Z",
+  "network": "solana",
+  "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "token": {
+    "name": "Bonk",
+    "symbol": "Bonk",
+    "decimals": 5,
+    "image_url": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
+    "coingecko_coin_id": "bonk",
+    "websites": [
+      "https://www.bonkcoin.com"
+    ]
+  },
+  "solana_mint": {
+    "found": true,
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": "8799426304878215465",
+    "decimals": 5,
+    "isInitialized": true,
+    "ownerProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+  },
+  "coingecko": {
+    "id": "bonk",
+    "symbol": "bonk",
+    "categories": [
+      "BNB Chain Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Meme",
+      "Arbitrum Ecosystem",
+      "Ethereum Ecosystem",
+      "Aptos Ecosystem",
+      "Dog-Themed"
+    ],
+    "price_usd": 0.00000167,
+    "price_change_24h": -17.53175,
+    "market_cap_usd": 147554347,
+    "homepage": "https://www.bonkcoin.com/",
+    "attribution": "Coin data by Coingecko"
+  },
+  "analysis": {
+    "score": 88,
+    "verdict": "Relatively safer — still DYOR",
+    "signals": [
+      {
+        "level": "ok",
+        "code": "mint_authority_revoked",
+        "title": "Mint authority revoked",
+        "detail": "No active mint authority on the SPL mint account."
+      },
+      {
+        "level": "ok",
+        "code": "freeze_authority_revoked",
+        "title": "Freeze authority revoked",
+        "detail": "No freeze authority on the mint."
+      },
+      {
+        "level": "ok",
+        "code": "liquidity_ok",
+        "title": "Meaningful DEX liquidity",
+        "detail": "Total tracked reserves ≈ $1.23M across GeckoTerminal pools."
+      },
+      {
+        "level": "ok",
+        "code": "listed_on_coingecko",
+        "title": "Listed on Coingecko",
+        "detail": "Coin id “bonk” — market data available for cross-check."
+      }
+    ],
+    "metrics": {
+      "price_usd": 0.000001672409746,
+      "reserve_usd": 1234916.5170057863,
+      "volume_h24_usd": 1325905.98812328,
+      "market_cap_or_fdv_usd": 147162463.144383,
+      "top_pools": [
+        {
+          "name": "Bonk / SOL",
+          "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+          "reserve_usd": 165189.5484,
+          "volume_h24": 840263.888726776,
+          "dex": null
+        },
+        {
+          "name": "Bonk / USDC",
+          "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+          "reserve_usd": 168017.717,
+          "volume_h24": 171839.968881215,
+          "dex": null
+        },
+        {
+          "name": "Bonk / USDC",
+          "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+          "reserve_usd": 57799.7975,
+          "volume_h24": 155244.336585309,
+          "dex": null
+        },
+        {
+          "name": "Bonk / SOL",
+          "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+          "reserve_usd": 42758.0614,
+          "volume_h24": 19594.5328170696,
+          "dex": null
+        },
+        {
+          "name": "Bonk / SOL",
+          "address": "AtcGozT6i1GR3wJAjVwRwmt7qbHqZrBUqKs2DcMAKoVe",
+          "reserve_usd": 27062.653,
+          "volume_h24": 29054.414262193,
+          "dex": null
+        }
+      ]
+    }
+  },
+  "sources": {
+    "geckoterminal": "https://api.geckoterminal.com (Coingecko onchain / keyless Public API)",
+    "coingecko": "https://api.coingecko.com/api/v3",
+    "solana_rpc": "https://api.mainnet-beta.solana.com"
+  },
+  "memo": "Bonk (Bonk) on Solana — PreSwap Radar memo. Verdict: Relatively safer — still DYOR (score 88/100). Price ≈ $0.000001672; tracked DEX reserves ≈ $1.23M; 24h volume ≈ $1.33M. Data: Coingecko / GeckoTerminal market + pool stats, plus live Solana mint/freeze authority from RPC. Not financial advice."
+}

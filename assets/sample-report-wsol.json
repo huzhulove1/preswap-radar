@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-05T12:34:55.209Z",
+  "network": "solana",
+  "mint": "So11111111111111111111111111111111111111112",
+  "token": {
+    "name": "Wrapped SOL",
+    "symbol": "SOL",
+    "decimals": 9,
+    "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+    "coingecko_coin_id": "wrapped-solana",
+    "websites": [
+      "https://solana.com"
+    ]
+  },
+  "solana_mint": {
+    "found": true,
+    "mintAuthority": null,
+    "freezeAuthority": null,
+    "supply": "0",
+    "decimals": 9,
+    "isInitialized": true,
+    "ownerProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+  },
+  "coingecko": {
+    "id": "wrapped-solana",
+    "symbol": "wsol",
+    "categories": [
+      "Crypto-Backed Tokens",
+      "Wrapped-Tokens",
+      "Solana Ecosystem"
+    ],
+    "price_usd": 54.94,
+    "price_change_24h": -17.44948,
+    "market_cap_usd": 761917917,
+    "homepage": "https://solana.com/",
+    "attribution": "Coin data by Coingecko"
+  },
+  "analysis": {
+    "score": 88,
+    "verdict": "Relatively safer — still DYOR",
+    "signals": [
+      {
+        "level": "ok",
+        "code": "mint_authority_revoked",
+        "title": "Mint authority revoked",
+        "detail": "No active mint authority on the SPL mint account."
+      },
+      {
+        "level": "ok",
+        "code": "freeze_authority_revoked",
+        "title": "Freeze authority revoked",
+        "detail": "No freeze authority on the mint."
+      },
+      {
+        "level": "ok",
+        "code": "liquidity_ok",
+        "title": "Meaningful DEX liquidity",
+        "detail": "Total tracked reserves ≈ $16.03B across GeckoTerminal pools."
+      },
+      {
+        "level": "ok",
+        "code": "listed_on_coingecko",
+        "title": "Listed on Coingecko",
+        "detail": "Coin id “wrapped-solana” — market data available for cross-check."
+      }
+    ],
+    "metrics": {
+      "price_usd": 55.337730583,
+      "reserve_usd": 16030982150.155745,
+      "volume_h24_usd": 2633716415.33156,
+      "market_cap_or_fdv_usd": 767443160.034017,
+      "top_pools": [
+        {
+          "name": "MONERO / SOL",
+          "address": "EmcrVz9WW3pWc6Zty1QMQ76RCjHnSdNpj54Muv6NMvNp",
+          "reserve_usd": 1781827869.4159,
+          "volume_h24": 3127180.3758019,
+          "dex": null
+        },
+        {
+          "name": "MONERO / SOL",
+          "address": "4Xt18Rq6EM7qHE8AeBidzkwJyRNPkjBsUrvuGuXfpcRY",
+          "reserve_usd": 1640640168.7464,
+          "volume_h24": 2953903.43387904,
+          "dex": null
+        },
+        {
+          "name": "MONERO / SOL",
+          "address": "BgnB7gHRAzYfiSZycJpRFXZ1kUazh1ExcPzsrrimKZoR",
+          "reserve_usd": 1790208987.3468,
+          "volume_h24": 2082664.20863429,
+          "dex": null
+        },
+        {
+          "name": "SOL / USDC",
+          "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+          "reserve_usd": 13305310.0781,
+          "volume_h24": 236061821.004928,
+          "dex": null
+        },
+        {
+          "name": "MONERO / SOL",
+          "address": "Cb4ABgKfb23bFwERGQCVbrR9n2uPvUHJEp4b7zEzWCn8",
+          "reserve_usd": 1067942839.0864,
+          "volume_h24": 2363933.28683094,
+          "dex": null
+        }
+      ]
+    }
+  },
+  "sources": {
+    "geckoterminal": "https://api.geckoterminal.com (Coingecko onchain / keyless Public API)",
+    "coingecko": "https://api.coingecko.com/api/v3",
+    "solana_rpc": "https://api.mainnet-beta.solana.com"
+  },
+  "memo": "Wrapped SOL (SOL) on Solana — PreSwap Radar memo. Verdict: Relatively safer — still DYOR (score 88/100). Price ≈ $55.34; tracked DEX reserves ≈ $16.03B; 24h volume ≈ $2.63B. Data: Coingecko / GeckoTerminal market + pool stats, plus live Solana mint/freeze authority from RPC. Not financial advice."
+}
