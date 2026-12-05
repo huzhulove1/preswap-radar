@@ -1,0 +1,15 @@
+{
+  "name": "preswap-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pre-swap Solana token safety check powered by Coingecko / GeckoTerminal + Solana RPC",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node src/cli-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
